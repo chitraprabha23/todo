@@ -1,0 +1,39 @@
+.app {
+  text-align: center;
+  font-family: "Times New Roman", serif;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+.input-box {
+  margin: 20px;
+}
+
+input {
+  padding: 3px;
+  width: 175px;
+}
+
+button {
+  margin-left: 5px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+.task-item {
+  margin: 25px;
+}
+
+.task-item h3 {
+  font-size: 19px;
+}
+
+.completed {
+  color: black;
+}
+
+.pending {
+  color: black;
+}
